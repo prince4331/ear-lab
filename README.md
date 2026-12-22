@@ -156,7 +156,7 @@ npm run type-check
 
 ### **Complete Documentation**
 - **README.md**: Comprehensive setup and deployment guide
-- **DEPLOYMENT.md**: Production deployment instructions
+- **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)**: Production deployment instructions (more guides in [docs/](docs/))
 - **API Documentation**: Backend API endpoint documentation
 - **Component Documentation**: Storybook-ready components
 - **Database Schema**: Prisma schema documentation

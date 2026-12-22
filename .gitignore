@@ -47,3 +47,6 @@ test
 prompt
 
 server.log
+# Local deploy and database files
+vercel.env
+db/*.db

@@ -1,5 +1,8 @@
 # 📤 How to Import Environment Variables to Vercel
 
+> **Note:** `vercel.env` is no longer stored in the repository, because it held real secrets. Create it locally (it is gitignored) with fresh values for `NEXTAUTH_SECRET`, `SESSION_SECRET` and `NEWSLETTER_SECRET` before importing.
+
+
 ## ✅ Quick Method: Upload .env File
 
 Since Vercel's new interface uses "Import .env" instead of manual entry, I've created a ready-to-use file for you.
