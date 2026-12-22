@@ -78,9 +78,9 @@ NEXT_PUBLIC_APP_URL=https://ear-lab.vercel.app
 DATABASE_URL=file:./dev.db
 
 # === SECRETS (Already Generated) ===
-NEWSLETTER_SECRET=dHAWLkmQs/lgxhpNvSpb8TZK6AbXY1Nm7YxaT6Yw/I0=
-NEXTAUTH_SECRET=kdamlaRKzXAbtSP+nDK9tPOlh6Bcrj55od5Tk7FiDRw=
-SESSION_SECRET=sgAsXDHNKqLXE80rgS63DOFk1plqNR1GzAdQZpyJ8zA=
+NEWSLETTER_SECRET=<generate a new value: openssl rand -base64 32>
+NEXTAUTH_SECRET=<generate a new value: openssl rand -base64 32>
+SESSION_SECRET=<generate a new value: openssl rand -base64 32>
 
 # === EMAIL (Update with your credentials) ===
 SMTP_HOST=smtp.mailgun.org

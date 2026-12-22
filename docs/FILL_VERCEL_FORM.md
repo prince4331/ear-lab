@@ -113,21 +113,21 @@ Environments: Production, Preview, Development
 #### **Variable 4:**
 ```
 Key: NEWSLETTER_SECRET
-Value: dHAWLkmQs/lgxhpNvSpb8TZK6AbXY1Nm7YxaT6Yw/I0=
+Value: <generate a new value: openssl rand -base64 32>
 Environments: Production, Preview, Development
 ```
 
 #### **Variable 5:**
 ```
 Key: NEXTAUTH_SECRET
-Value: kdamlaRKzXAbtSP+nDK9tPOlh6Bcrj55od5Tk7FiDRw=
+Value: <generate a new value: openssl rand -base64 32>
 Environments: Production, Preview, Development
 ```
 
 #### **Variable 6:**
 ```
 Key: SESSION_SECRET
-Value: sgAsXDHNKqLXE80rgS63DOFk1plqNR1GzAdQZpyJ8zA=
+Value: <generate a new value: openssl rand -base64 32>
 Environments: Production, Preview, Development
 ```
 

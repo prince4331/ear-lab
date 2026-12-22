@@ -108,9 +108,9 @@ Key                              Value
 NODE_ENV                         production
 NEXT_PUBLIC_APP_URL              https://ear-lab.vercel.app
 DATABASE_URL                     file:./dev.db
-NEWSLETTER_SECRET                dHAWLkmQs/lgxhpNvSpb8TZK...
-NEXTAUTH_SECRET                  kdamlaRKzXAbtSP+nDK9tPO...
-SESSION_SECRET                   sgAsXDHNKqLXE80rgS63DOF...
+NEWSLETTER_SECRET                <generate a new value: openssl rand -base64 32>
+NEXTAUTH_SECRET                  <generate a new value: openssl rand -base64 32>
+SESSION_SECRET                   <generate a new value: openssl rand -base64 32>
 ... (14 more)
 ```
 
